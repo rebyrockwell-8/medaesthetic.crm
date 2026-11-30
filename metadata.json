@@ -1,0 +1,8 @@
+{
+  "name": "MedAesthetic",
+  "description": "Zenoti-inspired MedSpa CRM, Omnichannel Inbox, and Automated Booking Operations Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
