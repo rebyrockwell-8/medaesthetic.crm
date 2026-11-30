@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-blush-50: #FDF8F9;
+  --color-blush-100: #FCEEEF;
+  --color-blush-200: #F8DCE2;
+  --color-rose-300: #E8B4BC;
+  --color-burgundy-600: #6D1D3A;
+  --color-burgundy-700: #55142C;
+  --color-burgundy-800: #3E0D1F;
+  --color-ink-900: #2A1F24;
+  --color-ink-600: #6E5A62;
+  --color-hairline: #EDE2E5;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FDF8F9;
+    color: #2A1F24;
+  }
+
+  h1, h2, .font-display {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for CRM tables and chat panes */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DFCACE;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A6AD;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
